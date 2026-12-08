@@ -1,10 +1,10 @@
 KeralaGold Backfill Validation Report
 =====================================
-Generated: 2026-12-06T20:46:52.643039+00:00
+Generated: 2026-12-08T23:41:09.006537+00:00
 Input: /home/runner/work/Goldrates/Goldrates/data/gold_rates_history.csv
-CSV records: 6505
-Parsed records: 6505
-Date range: 2009-11-01 to 2026-12-06
+CSV records: 6507
+Parsed records: 6507
+Date range: 2009-11-01 to 2026-12-08
 
 Overall result
 ==============
@@ -15,12 +15,12 @@ Backfill error-log entries: 0
 
 Source coverage
 ===============
-Published gram records: 5806
-Published pavan records: 6505
-Records with both sources: 5806
+Published gram records: 5808
+Published pavan records: 6507
+Records with both sources: 5808
 Pavan-only records: 699
 Gram-only records: 0
-Exact gram versus pavan/8 matches: 5806
+Exact gram versus pavan/8 matches: 5808
 Non-zero gram/pavan differences: 0
 
 Archive completion
@@ -38,7 +38,7 @@ Afternoon: 127
 Evening: 97
 Forenoon: 1
 Morning: 215
-Standard: 6065
+Standard: 6067
 
 Records by month
 ================
@@ -247,7 +247,7 @@ Records by month
 2026-09: 42
 2026-10: 37
 2026-11: 37
-2026-12: 14
+2026-12: 16
 
 Data-integrity errors
 =====================
